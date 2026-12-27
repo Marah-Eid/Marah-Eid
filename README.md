@@ -6,9 +6,9 @@
 
 <img src="assets/h-about-3.svg" alt="About me" width="100%" />
 
-I'm a junior software engineer who graduated from The Hashemite University. I build web and mobile apps end to end, from the database and API to the screen, and I care a lot about how they look and feel.
+Hi, I'm Marah, a junior full-stack developer who graduated from The Hashemite University. I build web and mobile apps end to end. On the front end I use React and Next.js, with PostgreSQL for data and NestJS for the back end and REST APIs. I also work with React Native (Expo), ASP.NET Core and SQL Server.
 
-I've interned as a frontend developer at Excellence Smart Solutions, working with React, Next.js and React Native, and as a full-stack developer at Orange Coding School, working with ASP.NET Core MVC. I want to keep growing in this field and learn from a real team.
+I've interned as a frontend developer at Excellence Smart Solutions and as a full-stack developer at Orange Coding School. I work well in a team and I'm used to Git and Jira. I want to grow more in this field.
 
 <img src="assets/h-tech-3.svg" alt="Tech stack" width="100%" />
 
