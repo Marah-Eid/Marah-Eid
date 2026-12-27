@@ -12,7 +12,7 @@ I've interned as a frontend developer at Excellence Smart Solutions and as a ful
 
 <img src="assets/h-tech-3.svg" alt="Tech stack" width="100%" />
 
-<img src="assets/tech-2.svg?v=2" alt="C#, .NET, React, Next.js, JavaScript, HTML, CSS, Figma, Git" width="100%" />
+<img src="assets/tech-3.svg" alt="React, Next.js, JavaScript, HTML, CSS, Figma, NestJS, PostgreSQL, Git" width="100%" />
 
 <img src="assets/h-projects-3.svg" alt="Projects" width="100%" />
 
